@@ -13,7 +13,7 @@ started_investing_date = np.datetime64('2005-01-01')
 # =========================
 # LOAD DATA
 # =========================
-spy = pd.read_csv("SPY.csv", parse_dates=["Date"])
+spy = pd.read_csv("spy.csv", parse_dates=["Date"])
 
 # Google Trends
 google_trend_fear = pd.read_csv("googleTrendsFear.csv")
